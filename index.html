@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Travel Itinerary</title>
+<style>
+body {
+  font-family: Inter, sans-serif;
+  margin: 0;
+  background: #582d7d;
+  color: #e6eef8;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+  padding: 5px;
+  box-sizing: border-box;
+}
+
+.logo {
+  display: block;
+  width: 80px;
+  margin: 5px auto;
+}
+
+/* Card styling */
+.card {
+  background: #6b3ea1;
+  border-radius: 10px;
+  padding: 6px;
+  margin-bottom: 8px;
+  width: 100%;
+  max-width: 380px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.5);
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  transition: transform 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-1px);
+}
+
+.card-content {
+  flex: 1 1 60%;
+  min-width: 60%;
+}
+
+.card-content h2 {
+  margin-top: 0;
+  font-size: 14px;
+  margin-bottom: 4px;
+  color: #ffcc00;
+}
+
+.card-content p {
+  margin: 2px 0;
+  font-size: 11px;
+  line-height: 1.1;
+}
+
+.card-content span {
+  font-weight: 600;
+}
+
+.card img {
+  flex: 1 1 35%;
+  max-width: 80px;
+  border-radius: 6px;
+  object-fit: cover;
+  margin-left: 6px;
+}
+
+/* Buttons for interactions */
+.action-btn {
+  display: inline-block;
+  margin-top: 4px;
+  padding: 4px 8px;
+  background: #ffcc00;
+  color: #582d7d;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  font-size: 11px;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.action-btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 2px 6px rgba(0,0,0,0.4);
+}
+
+/* Mobile adjustments */
+@media (max-width: 500px) {
+  .logo {
+    width: 70px;
+  }
+  .card {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 4px;
+    margin-bottom: 6px;
+  }
+  .card-content {
+    flex: 1 1 100%;
+    min-width: 100%;
+  }
+  .card img {
+    flex: 1 1 100%;
+    max-width: 100%;
+    margin-left: 0;
+    margin-top: 6px;
+  }
+  .action-btn {
+    width: 100%;
+    font-size: 10px;
+    padding: 3px 6px;
+  }
+}
+</style>
+</head>
+<body>
+
+<img class="logo" src="https://github.com/javad-niroumand/Lisa/blob/main/ChatGPT%20Image%20Nov%2025,%202025,%2002_43_24%20PM%20(1).png?raw=true" alt="Bank Logo">
+
+<!-- Flight Card -->
+<div class="card">
+  <div class="card-content">
+    <h2>Flüge</h2>
+    <p><span>Abflug:</span> Düsseldorf → Tokyo</p>
+    <p><span>Datum:</span> 20.12.2025</p>
+    <p><span>Rückflug:</span> Tokyo → Düsseldorf</p>
+    <p><span>Datum Rückflug:</span> 03.01.2026</p>
+    <p><span>Dauer:</span> 14 Tage</p>
+    <button class="action-btn">Details anzeigen</button>
+  </div>
+  <img src="https://static.vecteezy.com/system/resources/previews/044/253/322/non_2x/airplane-logo-template-airplane-logo-elements-airplane-logo-icon-vector.jpg" alt="Flight">
+</div>
+
+<!-- Hotel Card -->
+<div class="card">
+  <div class="card-content">
+    <h2>Hotel Reservierung</h2>
+    <p><span>Name:</span> Tokyo Grand Hotel</p>
+    <p><span>Personen:</span> 4</p>
+    <p><span>Check-in:</span> 20.12.2025</p>
+    <p><span>Check-out:</span> 03.01.2026</p>
+    <button class="action-btn">Reservierungsdetails</button>
+  </div>
+  <img src="https://cdn-icons-png.flaticon.com/512/139/139899.png" alt="Hotel">
+</div>
+
+<!-- Disneyland Card -->
+<div class="card">
+  <div class="card-content">
+    <h2>Disneyland Tokyo</h2>
+    <p><span>Datum:</span> 22.12.2025</p>
+    <p><span>Teilnehmer:</span> 4 Personen</p>
+    <p><span>Ticket:</span> Tageskarte inkl. Fast Pass</p>
+    <button class="action-btn">Ticket anzeigen</button>
+  </div>
+  <img src="https://images.seeklogo.com/logo-png/18/1/disneyland-park-logo-png_seeklogo-187098.png" alt="Disneyland">
+</div>
+
+<!-- Other activities -->
+<div class="card">
+  <div class="card-content">
+    <h2>Weitere Aktivitäten</h2>
+    <p><span>Sumo Training:</span> 23.12.2025</p>
+    <p><span>Teekunst Workshop:</span> 24.12.2025</p>
+    <p><span>Abendliche Stadtrundfahrt:</span> 25.12.2025</p>
+    <button class="action-btn">Details ansehen</button>
+  </div>
+  <img src="https://img.freepik.com/premium-vector/sumo-mascot-cartoon-character-logo-design_437308-48.jpg" alt="Activities">
+</div>
+
+</body>
+</html>
