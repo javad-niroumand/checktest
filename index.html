@@ -13,30 +13,29 @@ body {
   display: flex;
   flex-direction: column;
   align-items: center;
-  min-height: 100vh;
   padding: 5px;
   box-sizing: border-box;
 }
 
+/* Logo */
 .logo {
   display: block;
-  width: 80px;
+  width: 70px;
   margin: 5px auto;
 }
 
-/* Card styling */
+/* Cards */
 .card {
   background: #6b3ea1;
   border-radius: 10px;
-  padding: 6px;
-  margin-bottom: 8px;
+  padding: 8px;
+  margin-bottom: 6px;
   width: 100%;
-  max-width: 380px;
-  box-shadow: 0 2px 6px rgba(0,0,0,0.5);
+  max-width: 400px;
   display: flex;
   justify-content: space-between;
-  align-items: flex-start;
-  flex-wrap: wrap;
+  align-items: center;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.5);
   transition: transform 0.2s;
 }
 
@@ -44,21 +43,20 @@ body {
   transform: translateY(-1px);
 }
 
+/* Card content (text) */
 .card-content {
-  flex: 1 1 60%;
-  min-width: 60%;
+  flex: 1 1 65%;
+  font-size: 12px;
 }
 
 .card-content h2 {
-  margin-top: 0;
+  margin: 0 0 4px 0;
   font-size: 14px;
-  margin-bottom: 4px;
   color: #ffcc00;
 }
 
 .card-content p {
   margin: 2px 0;
-  font-size: 11px;
   line-height: 1.1;
 }
 
@@ -66,60 +64,52 @@ body {
   font-weight: 600;
 }
 
+/* Card image */
 .card img {
-  flex: 1 1 35%;
+  flex: 0 0 30%;
   max-width: 80px;
   border-radius: 6px;
   object-fit: cover;
   margin-left: 6px;
 }
 
-/* Buttons for interactions */
+/* Buttons */
 .action-btn {
-  display: inline-block;
   margin-top: 4px;
-  padding: 4px 8px;
-  background: #ffcc00;
-  color: #582d7d;
+  padding: 3px 6px;
+  font-size: 10px;
+  font-weight: 600;
   border: none;
   border-radius: 6px;
-  font-weight: 600;
-  font-size: 11px;
+  background: #ffcc00;
+  color: #582d7d;
   cursor: pointer;
-  transition: transform 0.2s, box-shadow 0.2s;
 }
 
 .action-btn:hover {
   transform: scale(1.05);
-  box-shadow: 0 2px 6px rgba(0,0,0,0.4);
 }
 
 /* Mobile adjustments */
 @media (max-width: 500px) {
-  .logo {
-    width: 70px;
-  }
   .card {
-    flex-direction: column;
+    flex-direction: row;
+    justify-content: space-between;
     align-items: center;
-    text-align: center;
     padding: 4px;
-    margin-bottom: 6px;
   }
   .card-content {
-    flex: 1 1 100%;
-    min-width: 100%;
+    flex: 1 1 65%;
+    font-size: 11px;
   }
   .card img {
-    flex: 1 1 100%;
-    max-width: 100%;
-    margin-left: 0;
-    margin-top: 6px;
+    flex: 0 0 25%;
+    max-width: 60px;
+    margin-left: 4px;
   }
   .action-btn {
-    width: 100%;
-    font-size: 10px;
-    padding: 3px 6px;
+    font-size: 9px;
+    padding: 2px 5px;
   }
 }
 </style>
